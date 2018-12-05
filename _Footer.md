@@ -1,0 +1,1 @@
+[View the available commands](https://ahaydon.github.io/Qlik-Cli/)
