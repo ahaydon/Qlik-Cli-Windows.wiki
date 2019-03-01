@@ -1,6 +1,6 @@
 
 
-# Multi-Node Operations
+# Multi-Site Operations
 
 Once the work-flow is worked out for connecting to a Qlik Sense site, you can use the basic functionality to allow for operations across Qlik Sense sites or tiers.
 
