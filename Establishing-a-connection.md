@@ -16,7 +16,7 @@ In order to successfully connect, TCP port 4242 will need to be available from t
 
 When interacting with Qlik Sense using the [Qlik Sense Repository API](https://help.qlik.com/en-US/sense-developer/September2018/Subsystems/RepositoryServiceAPI/Content/Sense_RepositoryServiceAPI/RepositoryServiceAPI-Introduction.htm), the permission to perform a given command will be dependent on the security rule evaluation for that user. For example, a RESTful API call to get an app list may return different values for a RootAdmin compared to a non-privileged user just as it would inside of the Qlik Sense Management Console. Example:
 
-```
+```powershell
 PS C:\> Get-PfxCertificate .\client.pfx | Connect-Qlik `
 -ComputerName qlikserver01.domain.ad -UserName INTERNAL\sa_api `
 -TrustAllCerts
