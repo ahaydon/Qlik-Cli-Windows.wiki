@@ -71,7 +71,7 @@ Importing an app file disk and publishing it to a stream specified by name:
 
 Removing all apps with a specified name:
 
-```
+```powershell
 PS C:\> (Get-QlikApp -filter "name eq 'ExampleApp'").count
 2
 Get-QlikApp -filter "name eq 'ExampleApp'" | Remove-QlikApp
@@ -92,7 +92,7 @@ Create a custom property with the values which correspond to the node names of a
 To explore commands which are exposed, run the `Get-Command -Module Qlik-Cli` command in the PowerShell console.
 
 For more details on a specific command, run the `Get-Help CommandName` command in the PowerShell console. Example:
-```
+```powershell
 PS C:\> Get-Help Connect-Qlik
 
 NAME
