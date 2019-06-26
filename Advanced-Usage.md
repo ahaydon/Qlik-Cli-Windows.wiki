@@ -8,7 +8,7 @@ Once the work-flow is worked out for connecting to a Qlik Sense site, you can us
 
 Connecting to one Qlik Sense site, exporting all the apps with a specified CustomProperty, then importing those apps into another site and publishing them:
 
-```
+```powershell
 PS C:\Temp>Get-PfxCertificate .\qlikserver01-client.pfx | `
 Connect-Qlik -ComputerName qlikserver01.domain.ad -UserName INTERNAL\sa_api -TrustAllCerts
 PS C:\Temp>Get-QlikApp -filter "customProperties.value eq 'Yes'" | `
